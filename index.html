@@ -179,7 +179,7 @@ const papers = [
   { title: "Femicidios en Ecuador (2015–2021): un análisis subnacional del impacto de la Ley de Erradicación de la Violencia de Género", authors: "Castillo-Fell, S.; Jaramillo-Ramón, J.P.", journal: "Reflexión Política, 26(53), 180–193", date: "2024-06-29", status: "published", doi: "10.29375/01240781.4995", keywords: "Ecuador, violencia de género, legislación, femicidio, análisis subnacional", abstract: "Esta investigación analiza el impacto de la Ley Orgánica de Erradicación de Violencia de Género sobre la tasa de femicidios a nivel subnacional en Ecuador." },
 
   // ---------- FORTHCOMING ----------
-  { title: "Late Industrialization and Economic Growth: Evidence from 94 Peripheral Economies", authors: "Jaramillo-Ramón, J.P.", journal: "CEPAL Review (accepted)", date: "2026-01-01", status: "forthcoming", doi: "", keywords: "late industrialization, economic growth, global periphery, development economics, panel data", abstract: "" },
+  { title: "Late Industrialization and Economic Growth: Evidence from 94 Peripheral Economies", authors: "Jaramillo-Ramón, J.P.", journal: "CEPAL Review (accepted)", date: "2027-01-01", status: "forthcoming", doi: "", keywords: "late industrialization, economic growth, global periphery, development economics, panel data", abstract: "" },
 
   // ---------- UNDER REVIEW ----------
   { title: "When Criminal Orders Break Down: From Regulated Market to Criminal War in Ecuador", authors: "Pino-Uribe, J.F.; Jaramillo-Ramón, J.P.", journal: "Book manuscript — proposal and sample chapter under consideration, Pitt Latin American Series, University of Pittsburgh Press", date: "2026-11-01", status: "review", doi: "", keywords: "criminal order, criminal war, subnational transnationality, prisons, ports, Ecuador", abstract: "Between 2016 and 2018 Ecuador recorded one of the lowest homicide rates in South America, 5.8 per 100,000 inhabitants; the rate reached 51.3 in 2025. Colombia went through two coca booms of comparable size, and only the second was followed by escalation. The book explains the difference through the breakdown of the criminal order that regulated the market, and through the subnational geography of export logistics in which the resulting war settled." },
@@ -204,7 +204,7 @@ const statusClass = { published: "status-published", forthcoming: "status-forthc
 
 let currentFilter = "all";
 
-function getYear(d) { return d ? new Date(d).getFullYear() : "—"; }
+function getYear(d) { return d ? d.slice(0, 4) : "—"; }
 
 function renderPapers() {
   const filtered = papers
